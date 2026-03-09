@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aquara | Higiene moderna para el baño en Chile</title>
+  <meta name="description" content="Aquara ofrece soluciones de higiene moderna para el baño en Chile. Instalación profesional de ducha bidet en Santiago y alrededores, desde $49.990." />
+  <meta name="theme-color" content="#0d2b45" />
+  <meta property="og:title" content="Aquara | Higiene moderna para el baño" />
+  <meta property="og:description" content="Instalación profesional de ducha bidet en Santiago. Soluciones modernas de higiene para el baño." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CL" />
+  <style>
+    :root {
+      --bg: #f5f8fb;
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-strong: #ffffff;
+      --primary: #0d2b45;
+      --primary-2: #123f66;
+      --accent: #66b8e8;
+      --text: #13202d;
+      --muted: #5f7387;
+      --line: rgba(13, 43, 69, 0.1);
+      --success: #25d366;
+      --shadow: 0 16px 40px rgba(13, 43, 69, 0.12);
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --radius-md: 16px;
+      --container: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(102, 184, 232, 0.18), transparent 28%),
+        radial-gradient(circle at right center, rgba(13, 43, 69, 0.06), transparent 30%),
+        linear-gradient(180deg, #fbfdff 0%, var(--bg) 100%);
+      line-height: 1.5;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(calc(100% - 32px), var(--container)); margin: 0 auto; }
+    .section { padding: 88px 0; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(102, 184, 232, 0.14);
+      color: var(--primary-2);
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(102, 184, 232, 0.16);
+    }
+    h1, h2, h3 { margin: 0; line-height: 1.08; letter-spacing: -0.03em; }
+    h1 { font-size: clamp(2.8rem, 6vw, 5.6rem); }
+    h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
+    h3 { font-size: 1.2rem; }
+    p { margin: 0; color: var(--muted); font-size: 1.03rem; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: rgba(251, 253, 255, 0.82);
+      border-bottom: 1px solid rgba(13, 43, 69, 0.08);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 78px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      position: relative;
+      box-shadow: 0 10px 24px rgba(13, 43, 69, 0.18);
+    }
+    .brand-mark::before {
+      content: "";
+      position: absolute;
+      inset: 10px 12px 8px 12px;
+      border-radius: 999px 999px 999px 4px;
+      background: rgba(255,255,255,0.95);
+      transform: rotate(38deg);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+    .nav-links a:hover { color: var(--primary); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+      color: #fff;
+      box-shadow: 0 14px 28px rgba(13, 43, 69, 0.18);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.8);
+      color: var(--primary);
+      border-color: rgba(13, 43, 69, 0.12);
+    }
+    .btn-whatsapp {
+      background: var(--success);
+      color: #fff;
+      box-shadow: 0 14px 28px rgba(37, 211, 102, 0.22);
+    }
+
+    .hero {
+      padding: 62px 0 52px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-copy {
+      display: grid;
+      gap: 24px;
+    }
+    .hero-copy p {
+      max-width: 650px;
+      font-size: 1.08rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 4px;
+    }
+    .hero-proof {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.78);
+      border: 1px solid rgba(13, 43, 69, 0.08);
+      color: var(--primary-2);
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+    .hero-card {
+      position: relative;
+      padding: 28px;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(180deg, rgba(255,255,255,0.95) 0%, rgba(243,248,253,0.95) 100%);
+      border: 1px solid rgba(13, 43, 69, 0.08);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      min-height: 520px;
+    }
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(102, 184, 232, 0.35), rgba(102, 184, 232, 0));
+      top: -60px;
+      right: -40px;
+      pointer-events: none;
+    }
+    .hero-visual {
+      height: 100%;
+      border-radius: 24px;
+      background:
+        linear-gradient(160deg, rgba(13,43,69,0.95) 0%, rgba(18,63,102,0.9) 42%, rgba(102,184,232,0.6) 100%);
+      padding: 28px;
+      display: grid;
+      align-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      inset: auto auto -70px -60px;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(255,255,255,0.18), rgba(255,255,255,0));
+      border-radius: 50%;
+    }
+    .visual-top, .visual-bottom {
+      position: relative;
+      z-index: 1;
+    }
+    .glass-card {
+      padding: 20px;
+      border-radius: 24px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px);
+      color: rgba(255,255,255,0.92);
+    }
+    .glass-card strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+    .glass-card small {
+      color: rgba(255,255,255,0.74);
+      font-size: 0.92rem;
+      display: block;
+      line-height: 1.5;
+    }
+    .badge-price {
+      display: inline-grid;
+      gap: 4px;
+      padding: 18px 20px;
+      width: fit-content;
+      border-radius: 22px;
+      background: rgba(255,255,255,0.92);
+      color: var(--primary);
+      box-shadow: 0 14px 34px rgba(8, 22, 35, 0.18);
+    }
+    .badge-price span {
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .badge-price strong {
+      font-size: 1.9rem;
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    .section-header {
+      max-width: 760px;
+      display: grid;
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .card {
+      padding: 28px;
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      box-shadow: 0 10px 28px rgba(13, 43, 69, 0.06);
+      backdrop-filter: blur(10px);
+    }
+    .card p { margin-top: 12px; }
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      display: inline-grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(13,43,69,0.1), rgba(102,184,232,0.18));
+      color: var(--primary);
+      margin-bottom: 18px;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .brand-story {
+      align-items: stretch;
+    }
+    .brand-panel {
+      background: linear-gradient(180deg, rgba(255,255,255,0.94), rgba(247,250,253,0.98));
+      padding: 30px;
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    .feature-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .feature-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(13, 43, 69, 0.08);
+    }
+    .feature-item:last-child { border-bottom: 0; padding-bottom: 0; }
+    .feature-bullet {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(102,184,232,0.18);
+      color: var(--primary);
+      font-size: 0.92rem;
+      font-weight: 700;
+      flex: 0 0 auto;
+      margin-top: 2px;
+    }
+
+    .price-box {
+      display: grid;
+      gap: 16px;
+      align-content: start;
+      background: linear-gradient(180deg, var(--primary) 0%, var(--primary-2) 100%);
+      color: #fff;
+    }
+    .price-box p, .price-box li { color: rgba(255,255,255,0.78); }
+    .price-big {
+      font-size: clamp(2.6rem, 5vw, 4.1rem);
+      line-height: 1;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+    }
+    .check-list {
+      display: grid;
+      gap: 10px;
+      padding: 0;
+      margin: 4px 0 0;
+      list-style: none;
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.98rem;
+    }
+    .check-list li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .testimonial {
+      display: grid;
+      gap: 16px;
+    }
+    .stars {
+      letter-spacing: 0.14em;
+      color: #e8b54b;
+      font-size: 1.05rem;
+    }
+    .quote {
+      color: var(--text);
+      font-size: 1.02rem;
+    }
+    .author {
+      display: grid;
+      gap: 2px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .author strong { color: var(--primary); }
+
+    .faq {
+      display: grid;
+      gap: 14px;
+    }
+    details {
+      border-radius: var(--radius-md);
+      background: rgba(255,255,255,0.82);
+      border: 1px solid var(--line);
+      padding: 0 22px;
+    }
+    summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 22px 0;
+      font-weight: 700;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-size: 1.3rem;
+      color: var(--accent);
+      flex: 0 0 auto;
+    }
+    details[open] summary::after { content: "−"; }
+    .faq-content {
+      padding: 0 0 22px;
+      color: var(--muted);
+    }
+
+    .cta-banner {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 62%, rgba(102,184,232,0.92) 100%);
+      color: #fff;
+      border-radius: 32px;
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+    .cta-banner::before {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.14), rgba(255,255,255,0));
+      right: -70px;
+      top: -90px;
+    }
+    .cta-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.15fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+    .cta-banner p { color: rgba(255,255,255,0.82); margin-top: 12px; }
+
+    footer {
+      padding: 34px 0 56px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      border-top: 1px solid rgba(13, 43, 69, 0.08);
+      padding-top: 22px;
+    }
+
+    .wa-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 70;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--success);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 18px 36px rgba(37, 211, 102, 0.28);
+      font-size: 1.6rem;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .grid-2,
+      .grid-3,
+      .cta-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-card { min-height: auto; }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .section { padding: 72px 0; }
+      .hero { padding-top: 38px; }
+      .topbar .btn-secondary { display: none; }
+      .card, .brand-panel, .hero-card, .cta-banner { padding: 22px; }
+      .btn { width: 100%; }
+      .hero-actions { flex-direction: column; }
+      .hero-proof { gap: 10px; }
+      .pill { width: 100%; justify-content: center; }
+      .badge-price strong { font-size: 1.65rem; }
+      .wa-float {
+        width: 56px;
+        height: 56px;
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Aquara inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Aquara</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#marca">Marca</a>
+        <a href="#solucion">Solución</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#precio">Precio</a>
+        <a href="#faq">Preguntas frecuentes</a>
+      </nav>
+      <a class="btn btn-secondary" href="https://wa.me/56929496632?text=Hola,%20quiero%20cotizar%20una%20soluci%C3%B3n%20de%20higiene%20moderna%20para%20mi%20ba%C3%B1o%20con%20Aquara." target="_blank" rel="noopener">Cotizar ahora</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Higiene moderna para el baño</span>
+          <h1>Una nueva experiencia de higiene, comodidad y bienestar en tu baño.</h1>
+          <p>
+            Aquara es una empresa chilena especializada en soluciones modernas de higiene personal para el baño. Integramos productos funcionales, instalación profesional y una experiencia limpia, discreta y confiable para hogares en Santiago y alrededores.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-whatsapp" href="https://wa.me/56929496632?text=Hola,%20quiero%20cotizar%20una%20soluci%C3%B3n%20de%20higiene%20moderna%20para%20mi%20ba%C3%B1o%20con%20Aquara." target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+            <a class="btn btn-secondary" href="#beneficios">Conocer beneficios</a>
+          </div>
+          <div class="hero-proof">
+            <span class="pill">Instalación profesional</span>
+            <span class="pill">Desde $49.990</span>
+            <span class="pill">Santiago y alrededores</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-visual">
+            <div class="visual-top">
+              <div class="glass-card">
+                <strong>Aquara</strong>
+                <small>Soluciones modernas para elevar el estándar de higiene y comodidad en el baño.</small>
+              </div>
+            </div>
+            <div class="visual-bottom">
+              <div class="badge-price">
+                <span>Instalación profesional</span>
+                <strong>Desde $49.990</strong>
+              </div>
+              <div class="glass-card" style="margin-top:16px; max-width: 320px;">
+                <strong>Ducha bidet</strong>
+                <small>Una solución discreta, práctica y moderna para mejorar la higiene personal todos los días.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="marca">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">La marca</span>
+          <h2>Una nueva forma de entender la higiene en el baño.</h2>
+          <p>
+            Aquara nace para modernizar la experiencia del baño en Chile. No solo instalamos un accesorio: entregamos una solución pensada para mejorar higiene, bienestar y comodidad con un servicio profesional, limpio y confiable.
+          </p>
+        </div>
+
+        <div class="grid-2 brand-story">
+          <div class="brand-panel">
+            <h3>Especialistas en higiene moderna para el hogar</h3>
+            <p>
+              Nuestra propuesta combina tecnología simple, instalación experta y una experiencia de uso más cómoda e higiénica. Cada proyecto se aborda con prolijidad, buena atención y foco en resultados duraderos.
+            </p>
+            <div class="feature-list">
+              <div class="feature-item">
+                <div class="feature-bullet">1</div>
+                <div>
+                  <strong>Visión de marca</strong>
+                  <p>Posicionamos a Aquara como una empresa chilena dedicada a elevar el estándar de higiene en el baño.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-bullet">2</div>
+                <div>
+                  <strong>Servicio profesional</strong>
+                  <p>Instalación rápida, técnica y cuidada para que el cliente no tenga que preocuparse por nada.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-bullet">3</div>
+                <div>
+                  <strong>Bienestar diario</strong>
+                  <p>Soluciones prácticas que transforman una rutina cotidiana en una experiencia más limpia y cómoda.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="brand-panel">
+            <h3>Por qué Aquara se siente diferente</h3>
+            <p>
+              Diseñamos una experiencia de marca sobria, moderna y confiable, pensada para familias y personas que valoran la higiene, el detalle y la comodidad en su hogar.
+            </p>
+            <div class="grid-2" style="margin-top: 22px; gap: 16px;">
+              <div class="card" style="padding: 20px;">
+                <div class="icon">✦</div>
+                <h3>Elegancia funcional</h3>
+                <p>Diseño discreto y estético para integrarse con naturalidad al baño.</p>
+              </div>
+              <div class="card" style="padding: 20px;">
+                <div class="icon">✓</div>
+                <h3>Confianza técnica</h3>
+                <p>Instalación profesional con foco en prolijidad, compatibilidad y buen servicio.</p>
+              </div>
+              <div class="card" style="padding: 20px;">
+                <div class="icon">◌</div>
+                <h3>Higiene real</h3>
+                <p>Una alternativa moderna para mejorar la limpieza personal de forma simple.</p>
+              </div>
+              <div class="card" style="padding: 20px;">
+                <div class="icon">↗</div>
+                <h3>Atención rápida</h3>
+                <p>Proceso ágil por WhatsApp para cotizar, resolver dudas y coordinar instalación.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="solucion">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Solución destacada</span>
+          <h2>Ducha bidet: una solución moderna para tu baño.</h2>
+          <p>
+            La ducha bidet árabe es un sistema práctico de higiene personal que se instala junto al WC. Permite una limpieza con agua, cómoda y precisa, integrándose de forma discreta al espacio y mejorando la experiencia diaria del baño.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">01</div>
+            <h3>Qué es</h3>
+            <p>Un sistema de higiene personal de uso simple, discreto y moderno para incorporar agua en la rutina diaria del baño.</p>
+          </article>
+          <article class="card">
+            <div class="icon">02</div>
+            <h3>Cómo funciona</h3>
+            <p>Se conecta al sistema existente del baño y queda listo para usar, con una instalación rápida y profesional.</p>
+          </article>
+          <article class="card">
+            <div class="icon">03</div>
+            <h3>Por qué mejora tu rutina</h3>
+            <p>Entrega una sensación de mayor limpieza, más confort y una experiencia más actual en el hogar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Beneficios</span>
+          <h2>Higiene, comodidad y diseño en una sola solución.</h2>
+          <p>
+            Aquara está pensada para personas y familias que valoran el bienestar cotidiano, la limpieza y una solución elegante para el baño.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">✧</div>
+            <h3>Mayor higiene personal</h3>
+            <p>Incorpora una limpieza con agua que mejora la sensación de frescura y bienestar.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◎</div>
+            <h3>Más comodidad diaria</h3>
+            <p>Una alternativa simple, funcional y cómoda para el uso cotidiano del baño.</p>
+          </article>
+          <article class="card">
+            <div class="icon">△</div>
+            <h3>Solución moderna</h3>
+            <p>Un complemento actual para baños que buscan combinar practicidad y estética.</p>
+          </article>
+          <article class="card">
+            <div class="icon">♥</div>
+            <h3>Ideal para familias</h3>
+            <p>Especialmente útil en hogares con niños, adultos mayores o etapas de postparto.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Instalación rápida</h3>
+            <p>El servicio está diseñado para implementar la solución de manera ágil y ordenada.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◻</div>
+            <h3>Diseño discreto</h3>
+            <p>Su presencia es sobria y limpia, integrándose de forma natural al ambiente del baño.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <span class="eyebrow">Instalación profesional</span>
+            <h2 style="margin-top:16px;">Un servicio serio, prolijo y confiable.</h2>
+            <p style="margin-top:16px;">
+              Aquara incluye instalación profesional para que la experiencia sea simple desde el primer contacto. Revisamos compatibilidad básica, cuidamos el espacio de trabajo y entregamos una solución lista para usar con terminaciones limpias.
+            </p>
+            <ul class="check-list">
+              <li>Instalación realizada por personal con experiencia.</li>
+              <li>Proceso rápido, limpio y coordinado.</li>
+              <li>Atención directa y personalizada por WhatsApp.</li>
+              <li>Servicio inicial en Santiago y alrededores.</li>
+            </ul>
+          </div>
+
+          <div class="card price-box" id="precio">
+            <span class="eyebrow" style="background: rgba(255,255,255,0.12); color: #fff;">Precio referencial</span>
+            <h2 style="margin-top:14px; color:#fff;">Instalación desde</h2>
+            <div class="price-big">$49.990</div>
+            <p>El valor final puede variar según las condiciones del baño y el tipo de instalación requerida.</p>
+            <ul class="check-list">
+              <li>Asesoría inicial por WhatsApp.</li>
+              <li>Servicio enfocado en experiencia, rapidez y confianza.</li>
+              <li>Coordinación clara para instalación en Santiago.</li>
+            </ul>
+            <div style="padding-top: 8px;">
+              <a class="btn btn-whatsapp" href="https://wa.me/56929496632?text=Hola,%20quiero%20cotizar%20una%20soluci%C3%B3n%20de%20higiene%20moderna%20para%20mi%20ba%C3%B1o%20con%20Aquara." target="_blank" rel="noopener">Cotizar instalación</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Confianza</span>
+          <h2>Una experiencia pensada para dar seguridad desde el primer contacto.</h2>
+          <p>
+            Cada detalle de Aquara busca transmitir una marca moderna, responsable y cercana, con foco en buena atención, prolijidad y respuesta rápida.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">◎</div>
+            <h3>Atención personalizada</h3>
+            <p>Cotización y coordinación directa para resolver dudas con rapidez y claridad.</p>
+          </article>
+          <article class="card">
+            <div class="icon">✓</div>
+            <h3>Instalación profesional</h3>
+            <p>Un servicio pensado para ofrecer tranquilidad, orden y una buena experiencia final.</p>
+          </article>
+          <article class="card">
+            <div class="icon">↗</div>
+            <h3>Respuesta rápida</h3>
+            <p>Comunicación ágil por WhatsApp para avanzar de manera simple y sin fricciones.</p>
+          </article>
+        </div>
+
+        <div class="grid-3" style="margin-top: 24px;">
+          <article class="card testimonial">
+            <div class="stars">★★★★★</div>
+            <p class="quote">“Muy buena experiencia. Todo se coordinó de forma clara y la instalación quedó impecable. Se siente como una mejora real en el baño.”</p>
+            <div class="author">
+              <strong>Carolina M.</strong>
+              <span>Providencia · Testimonio referencial</span>
+            </div>
+          </article>
+          <article class="card testimonial">
+            <div class="stars">★★★★★</div>
+            <p class="quote">“Me gustó que el servicio fue rápido, limpio y muy profesional. El producto se ve discreto y funciona perfecto.”</p>
+            <div class="author">
+              <strong>Ignacio R.</strong>
+              <span>Las Condes · Testimonio referencial</span>
+            </div>
+          </article>
+          <article class="card testimonial">
+            <div class="stars">★★★★★</div>
+            <p class="quote">“Aquara se siente como una marca moderna. La atención fue cercana y la instalación nos dio mucha confianza desde el inicio.”</p>
+            <div class="author">
+              <strong>María J.</strong>
+              <span>Ñuñoa · Testimonio referencial</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Resolvemos las dudas más comunes.</h2>
+          <p>
+            Si quieres evaluar si esta solución es adecuada para tu baño, aquí tienes respuestas rápidas a las preguntas más habituales.
+          </p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>¿Qué es una ducha bidet?</summary>
+            <div class="faq-content">Es una solución moderna de higiene personal para el baño que permite una limpieza con agua, de forma práctica, cómoda y discreta.</div>
+          </details>
+          <details>
+            <summary>¿Sirve para cualquier baño?</summary>
+            <div class="faq-content">En muchos casos sí, aunque siempre es recomendable revisar la compatibilidad básica del espacio antes de instalar.</div>
+          </details>
+          <details>
+            <summary>¿Se puede instalar en departamento?</summary>
+            <div class="faq-content">Sí, normalmente puede instalarse en departamentos, siempre considerando las condiciones específicas del baño.</div>
+          </details>
+          <details>
+            <summary>¿Cuánto demora la instalación?</summary>
+            <div class="faq-content">La instalación suele ser rápida, aunque el tiempo puede variar según las condiciones del lugar y el tipo de conexión disponible.</div>
+          </details>
+          <details>
+            <summary>¿Cómo puedo cotizar?</summary>
+            <div class="faq-content">Puedes escribir directamente por WhatsApp para recibir orientación, resolver dudas y coordinar una cotización inicial.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-grid">
+            <div>
+              <span class="eyebrow" style="background: rgba(255,255,255,0.14); color: #fff;">Cotiza hoy</span>
+              <h2 style="margin-top:16px; color:#fff;">Moderniza la higiene de tu baño con Aquara.</h2>
+              <p>
+                Da el siguiente paso hacia una experiencia de baño más cómoda, limpia y actual. Escríbenos y cotiza tu instalación profesional.
+              </p>
+            </div>
+            <div>
+              <a class="btn btn-whatsapp" href="https://wa.me/56929496632?text=Hola,%20quiero%20cotizar%20una%20soluci%C3%B3n%20de%20higiene%20moderna%20para%20mi%20ba%C3%B1o%20con%20Aquara." target="_blank" rel="noopener">Hablar por WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <strong style="color: var(--primary);">Aquara</strong><br />
+        Higiene moderna para el baño en Chile.
+      </div>
+      <div>Santiago y alrededores · WhatsApp +56 9 2949 6632</div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/56929496632?text=Hola,%20quiero%20cotizar%20una%20soluci%C3%B3n%20de%20higiene%20moderna%20para%20mi%20ba%C3%B1o%20con%20Aquara." target="_blank" rel="noopener" aria-label="WhatsApp Aquara">✆</a>
+</body>
+</html>
